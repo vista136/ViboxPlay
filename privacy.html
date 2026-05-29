@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebijakan Privasi & Disclaimer РђЊ ViBoxPlay</title>
+    <style>
+        :root {
+            --bg: #0f0f1a;
+            --surface: #1a1a2e;
+            --surface2: #22223a;
+            --border: rgba(255, 255, 255, 0.08);
+            --accent: #4f8ef7;
+            --accent-soft: rgba(79, 142, 247, 0.12);
+            --text-primary: #f0f0f5;
+            --text-secondary: #a0a0b8;
+            --text-muted: #606078;
+            --warning-bg: rgba(240, 160, 48, 0.1);
+            --warning-border: #f0a030;
+            --warning-text: #f0c070;
+            --success: #5cbe88;
+            --red: #e05c5c;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.7;
+            font-size: 15px;
+            padding: 0;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 28px 20px 60px;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding-bottom: 24px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: #16162a;
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .logo svg {
+            width: 30px;
+            height: 30px;
+        }
+
+        .header-text .app-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-primary);
+            letter-spacing: 0.3px;
+        }
+
+        .header-text .app-sub {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-top: 2px;
+        }
+
+        .meta {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            padding: 10px 14px;
+            background: var(--surface);
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        /* Section badge */
+        .section-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: var(--accent-soft);
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+
+        .section-badge.orange {
+            color: #f0a030;
+            background: rgba(240, 160, 48, 0.12);
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+
+        h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 24px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h3::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 16px;
+            background: var(--accent);
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+            line-height: 1.75;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 10px;
+        }
+
+        ul li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            padding: 5px 0 5px 20px;
+            position: relative;
+            border-bottom: 1px solid var(--border);
+        }
+
+        ul li:last-child {
+            border-bottom: none;
+        }
+
+        ul li::before {
+            content: 'Рђ║';
+            position: absolute;
+            left: 4px;
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        em {
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        /* Cards */
+        .info-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 18px;
+            margin-bottom: 24px;
+        }
+
+        .info-card p {
+            margin: 0;
+        }
+
+        .warning-card {
+            background: var(--warning-bg);
+            border-left: 3px solid var(--warning-border);
+            border-radius: 0 10px 10px 0;
+            padding: 12px 16px;
+            margin: 16px 0;
+        }
+
+        .warning-card p {
+            color: var(--warning-text);
+            margin: 0;
+            font-size: 13px;
+        }
+
+        /* Contact box */
+        .contact-box {
+            background: var(--surface);
+            border: 1px solid rgba(79, 142, 247, 0.25);
+            border-radius: 12px;
+            padding: 16px 18px;
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin: 16px 0;
+        }
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--accent-soft);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .contact-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .contact-email {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--accent);
+            word-break: break-all;
+        }
+
+        .contact-note {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        /* Tag pills */
+        .pill {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 500;
+            padding: 2px 10px;
+            border-radius: 999px;
+            margin-right: 6px;
+            margin-bottom: 4px;
+        }
+
+        .pill-blue {
+            background: rgba(79, 142, 247, 0.15);
+            color: #7ab2f8;
+        }
+
+        .pill-green {
+            background: rgba(92, 190, 136, 0.15);
+            color: #5cbe88;
+        }
+
+        .pill-red {
+            background: rgba(224, 92, 92, 0.15);
+            color: #e05c5c;
+        }
+
+        .pill-orange {
+            background: rgba(240, 160, 48, 0.15);
+            color: #f0a030;
+        }
+
+        /* Divider */
+        .divider {
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 36px 0;
+            position: relative;
+        }
+
+        .divider-label {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--bg);
+            padding: 0 12px;
+            font-size: 11px;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            margin-top: 36px;
+        }
+
+        .footer p {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        /* Feature tags row */
+        .tags-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 12px 0;
+        }
+
+        /* Section spacing */
+        .policy-section {
+            margin-bottom: 8px;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--surface2);
+            border-radius: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">
+                <svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="12" height="12" rx="3" fill="#4f8ef7" />
+                    <rect x="16" y="2" width="12" height="12" rx="3" fill="#e05c5c" />
+                    <rect x="2" y="16" width="12" height="12" rx="3" fill="#5cbe88" />
+                    <rect x="16" y="16" width="12" height="12" rx="3" fill="#f0a030" />
+                </svg>
+            </div>
+            <div class="header-text">
+                <div class="app-name">ViBoxPlay</div>
+                <div class="app-sub">Kebijakan Privasi &amp; Disclaimer Resmi</div>
+            </div>
+        </div>
+
+        <!-- Meta -->
+        <div class="meta">
+            ­ЪЊЁ Terakhir diperbarui: April 2025 &nbsp;┬и&nbsp; Berlaku untuk aplikasi Android ViBoxPlay
+        </div>
+
+        <!-- ======================== -->
+        <!--   KEBIJAKAN PRIVASI      -->
+        <!-- ======================== -->
+
+        <div class="section-badge">­Ъћњ Kebijakan Privasi</div>
+        <h2>Kebijakan Privasi ViBoxPlay</h2>
+
+        <div class="info-card">
+            <p>Dengan menggunakan aplikasi ViBoxPlay, Anda menyatakan telah membaca, memahami, dan menyetujui seluruh
+                ketentuan yang tercantum dalam kebijakan privasi ini.</p>
+        </div>
+
+        <div class="policy-section">
+            <h3>1. Informasi yang Kami Kumpulkan</h3>
+            <p>ViBoxPlay dapat mengumpulkan informasi berikut dalam rangka peningkatan pengalaman pengguna:</p>
+            <ul>
+                <li>Data penggunaan aplikasi secara anonim (fitur yang diakses, durasi penggunaan)</li>
+                <li>Informasi perangkat seperti jenis perangkat, versi sistem operasi Android, dan resolusi layar</li>
+                <li>Data diagnostik dan laporan <em>crash</em> untuk keperluan pemeliharaan teknis</li>
+                <li>Preferensi konten yang disesuaikan selama sesi penggunaan berlangsung</li>
+            </ul>
+        </div>
+
+        <div class="policy-section">
+            <h3>2. Cara Kami Menggunakan Informasi</h3>
+            <p>Informasi yang dikumpulkan digunakan semata-mata untuk:</p>
+            <ul>
+                <li>Memastikan aplikasi berjalan dengan baik dan stabil</li>
+                <li>Melakukan pemeliharaan dan pembaruan teknis aplikasi secara berkala</li>
+                <li>Menganalisis performa aplikasi guna meningkatkan kualitas layanan</li>
+                <li>Merespons laporan, masukan, dan keluhan pengguna</li>
+            </ul>
+        </div>
+
+        <div class="policy-section">
+            <h3>3. Berbagi Data dengan Pihak Ketiga</h3>
+            <p>ViBoxPlay <strong>tidak menjual, menyewakan, atau memperdagangkan</strong> data pribadi pengguna kepada
+                pihak ketiga manapun. Namun, aplikasi ini menampilkan konten yang bersumber langsung (<em>direct
+                    source</em>) dari penyedia layanan pihak ketiga masing-masing. Interaksi Anda dengan konten tersebut
+                dapat tunduk pada kebijakan privasi penyedia konten yang bersangkutan.</p>
+        </div>
+
+        <div class="policy-section">
+            <h3>4. Keamanan Data</h3>
+            <p>Kami menerapkan langkah-langkah keamanan yang wajar untuk melindungi informasi pengguna. Namun demikian,
+                tidak ada metode transmisi data melalui internet yang dapat dijamin keamanannya secara 100%.</p>
+        </div>
+
+        <div class="policy-section">
+            <h3>5. Data Anak-anak</h3>
+            <p>ViBoxPlay tidak secara sengaja mengumpulkan data pribadi dari anak-anak di bawah usia 13 tahun. Jika Anda
+                adalah orang tua atau wali dan mendapati anak Anda telah memberikan informasi pribadi kepada kami,
+                segera hubungi kami melalui email yang tertera di bawah.</p>
+        </div>
+
+        <div class="policy-section">
+            <h3>6. Perubahan Kebijakan Privasi</h3>
+            <p>Kami berhak memperbarui kebijakan privasi ini sewaktu-waktu tanpa pemberitahuan sebelumnya. Setiap
+                perubahan akan diinformasikan melalui pembaruan aplikasi. Penggunaan aplikasi setelah perubahan
+                diterbitkan dianggap sebagai bentuk persetujuan terhadap kebijakan yang telah diperbarui.</p>
+        </div>
+
+        <!-- Divider -->
+        <div class="divider">
+            <span class="divider-label">Рюд &nbsp; BAGIAN BERIKUTNYA &nbsp; Рюд</span>
+        </div>
+
+        <!-- ======================== -->
+        <!--      DISCLAIMER          -->
+        <!-- ======================== -->
+
+        <div class="section-badge orange">Рџа№ИЈ Disclaimer</div>
+        <h2>Pernyataan Penafian (Disclaimer)</h2>
+
+        <div class="warning-card">
+            <p>Рџа№ИЈ Harap baca pernyataan penafian ini dengan saksama sebelum menggunakan layanan ViBoxPlay.</p>
+        </div>
+
+        <p>Aplikasi ViBoxPlay menyediakan akses ke tiga kategori konten:</p>
+        <div class="tags-row">
+            <span class="pill pill-blue">­ЪЊ║ Live TV</span>
+            <span class="pill pill-red">­Ъјг Movie</span>
+            <span class="pill pill-green">­Ъј« Game</span>
+        </div>
+
+        <div class="policy-section">
+            <h3>1. Status Konten</h3>
+            <p>ViBoxPlay adalah platform agregator konten. <strong>Seluruh konten yang tersedia di dalam aplikasi ini
+                    bukan milik ViBoxPlay.</strong> Konten ditampilkan melalui sumber langsung (<em>direct source</em>)
+                ke penyedia atau pemilik konten masing-masing.</p>
+        </div>
+
+        <div class="policy-section">
+            <h3>2. Tanggung Jawab Konten</h3>
+            <p>ViBoxPlay tidak bertanggung jawab atas:</p>
+            <ul>
+                <li>Ketersediaan, akurasi, atau keabsahan konten dari penyedia pihak ketiga</li>
+                <li>Perubahan, penghapusan, atau gangguan pada konten yang disediakan oleh sumber pihak ketiga</li>
+                <li>Kualitas siaran, kecepatan <em>streaming</em>, atau masalah teknis yang berasal dari sisi penyedia
+                    konten</li>
+                <li>Konten yang mungkin dianggap tidak sesuai oleh sebagian pengguna</li>
+            </ul>
+        </div>
+
+        <div class="policy-section">
+            <h3>3. Tidak Ada Penjualan Konten</h3>
+            <p>ViBoxPlay <strong>tidak menjual konten apapun</strong> kepada pengguna. Pembayaran yang tersedia di dalam
+                aplikasi ini ditujukan <strong>semata-mata untuk biaya perawatan dan operasional aplikasi</strong>,
+                bukan sebagai imbalan atas konten yang ditampilkan.</p>
+        </div>
+
+        <div class="policy-section">
+            <h3>4. Hak Kekayaan Intelektual</h3>
+            <p>Semua hak kekayaan intelektual atas konten yang ditampilkan dalam aplikasi ini sepenuhnya merupakan milik
+                penyedia dan pemilik konten yang bersangkutan. ViBoxPlay menghormati hak-hak tersebut dan tidak
+                mengklaim kepemilikan atas konten apapun yang bukan miliknya.</p>
+        </div>
+
+        <div class="policy-section">
+            <h3>5. Penyelesaian Keluhan</h3>
+            <p>Jika Anda adalah pemilik konten atau pihak yang merasa dirugikan atas penayangan konten di dalam aplikasi
+                ViBoxPlay, kami terbuka untuk berdialog dan menyelesaikan permasalahan secara kekeluargaan. Silakan
+                hubungi kami melalui:</p>
+
+            <div class="contact-box">
+                <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <rect x="2" y="4" width="16" height="12" rx="2.5" stroke="#4f8ef7" stroke-width="1.5" />
+                        <path d="M2 7.5l8 5 8-5" stroke="#4f8ef7" stroke-width="1.5" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div>
+                    <div class="contact-label">Email Resmi Pengaduan &amp; Kontak</div>
+                    <div class="contact-email">admin@viboxplay.com</div>
+                    <div class="contact-note">Kami akan merespons dalam 3РђЊ5 hari kerja</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="policy-section">
+            <h3>6. Batasan Tanggung Jawab</h3>
+            <p>Sejauh diizinkan oleh hukum yang berlaku, ViBoxPlay tidak bertanggung jawab atas kerugian langsung maupun
+                tidak langsung yang timbul dari penggunaan atau ketidakmampuan menggunakan aplikasi ini, termasuk namun
+                tidak terbatas pada kehilangan data, gangguan layanan, atau kerugian finansial dalam bentuk apapun.</p>
+        </div>
+
+        <div class="policy-section">
+            <h3>7. Hukum yang Berlaku</h3>
+            <p>Kebijakan Privasi dan Disclaimer ini disusun dan tunduk pada hukum yang berlaku di <strong>Republik
+                    Indonesia</strong>.</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>┬Е 2025 <strong>ViBoxPlay</strong>. Seluruh hak dilindungi undang-undang.</p>
+            <p>Pertanyaan &amp; pengaduan: <a href="mailto:admin@viboxplay.com">admin@viboxplay.com</a></p>
+        </div>
+
+    </div>
+</body>
+
+</html>
